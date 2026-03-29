@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\controllers\\pricingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\views\\pricing\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/SUN08_MAIN/MentorAppDb/True/SqlTable/dbo.Sliders.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/SUN08_MAIN/MentorAppDb/True/SqlTable/dbo.__EFMigrationsHistory.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\data\\mentorappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\data\\mentorappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\migrations\\20260329091240_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\migrations\\20260329091240_mig1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|c:\\users\\fatimakhm\\desktop\\labmvc\\mentorapplab\\mentorapplab\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D86586C8-EFFF-4E7E-9236-7F7D054084EF}|MentorAppLab\\MentorAppLab.csproj|solutionrelative:mentorapplab\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 297,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MentorAppLab\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MentorAppLab\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T07:20:08.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Views\\Pricing\\Index.cshtml",
+              "RelativeDocumentMoniker": "MentorAppLab\\Views\\Pricing\\Index.cshtml",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Views\\Pricing\\Index.cshtml",
+              "RelativeToolTip": "MentorAppLab\\Views\\Pricing\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T07:28:27.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MentorAppLab\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MentorAppLab\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T06:57:36.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PricingController.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Controllers\\PricingController.cs",
+              "RelativeDocumentMoniker": "MentorAppLab\\Controllers\\PricingController.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Controllers\\PricingController.cs",
+              "RelativeToolTip": "MentorAppLab\\Controllers\\PricingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T07:27:20.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.Sliders [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/SUN08_MAIN/MentorAppDb/True/SqlTable/dbo.Sliders.sql",
+              "ToolTip": "dbo.Sliders [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-29T10:30:49.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeVm.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\ViewModels\\HomeVm.cs",
+              "RelativeDocumentMoniker": "MentorAppLab\\ViewModels\\HomeVm.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\ViewModels\\HomeVm.cs",
+              "RelativeToolTip": "MentorAppLab\\ViewModels\\HomeVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:14:07.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MentorAppLab\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MentorAppLab\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T10:07:05.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MentorAppLab\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MentorAppLab\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:59:22.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "dbo.__EFMigrationsHistory [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/SUN08_MAIN/MentorAppDb/True/SqlTable/dbo.__EFMigrationsHistory.sql",
+              "ToolTip": "dbo.__EFMigrationsHistory [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-29T09:47:57.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Program.cs",
+              "RelativeDocumentMoniker": "MentorAppLab\\Program.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Program.cs",
+              "RelativeToolTip": "MentorAppLab\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T06:56:42.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260329091240_mig1.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Migrations\\20260329091240_mig1.cs",
+              "RelativeDocumentMoniker": "MentorAppLab\\Migrations\\20260329091240_mig1.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Migrations\\20260329091240_mig1.cs",
+              "RelativeToolTip": "MentorAppLab\\Migrations\\20260329091240_mig1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T09:20:08.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MentorAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Data\\MentorAppDbContext.cs",
+              "RelativeDocumentMoniker": "MentorAppLab\\Data\\MentorAppDbContext.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Data\\MentorAppDbContext.cs",
+              "RelativeToolTip": "MentorAppLab\\Data\\MentorAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T07:31:54.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Slider.cs",
+              "DocumentMoniker": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Models\\Slider.cs",
+              "RelativeDocumentMoniker": "MentorAppLab\\Models\\Slider.cs",
+              "ToolTip": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\Models\\Slider.cs",
+              "RelativeToolTip": "MentorAppLab\\Models\\Slider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T07:48:06.056Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 85,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
