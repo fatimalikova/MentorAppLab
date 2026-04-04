@@ -6,6 +6,16 @@
 * License: https://bootstrapmade.com/license/
 */
 
+//ctrl + shift + r= hard refresh to clear cache and see changes in js file
+var path = window.location.pathname.split("/")[1];//for active menu in nav
+if (path == "") {
+    document.getElementById("home").classList.add("active");
+}
+else {
+    document.getElementById(path).classList.add("active");
+}
+
+
 (function() {
   "use strict";
 

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MentorAppLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56c244fa3ed65521d387fe4ce1ff134c843b1dd7")]
 [assembly: System.Reflection.AssemblyProductAttribute("MentorAppLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MentorAppLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

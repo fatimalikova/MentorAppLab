@@ -31,7 +31,6 @@ wwwroot\assets\img\person\person-m-9.webp
 wwwroot\assets\img\trainers\trainer-1.jpg
 wwwroot\assets\img\trainers\trainer-2.jpg
 wwwroot\assets\img\trainers\trainer-3.jpg
-wwwroot\assets\js\main.js
 wwwroot\assets\scss\Readme.txt
 wwwroot\assets\vendor\aos\aos.cjs.js
 wwwroot\assets\vendor\aos\aos.css
@@ -156,3 +155,4 @@ wwwroot\lib\jquery\dist\jquery.js
 wwwroot\lib\jquery\dist\jquery.min.js
 wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\assets\js\main.js

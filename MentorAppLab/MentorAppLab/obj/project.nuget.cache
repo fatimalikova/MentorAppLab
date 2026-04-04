@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "L7+yynLj3VM=",
+  "dgSpecHash": "/c6pHuStHHw=",
   "success": true,
-  "projectFilePath": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\MentorAppLab.csproj",
+  "projectFilePath": "C:\\Users\\fatimakhm\\Desktop\\MentorAppPractice\\MentorAppLab\\MentorAppLab\\MentorAppLab.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\fatimakhm\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\fatimakhm\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",

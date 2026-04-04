@@ -2405,11 +2405,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\MentorAppLab.csproj",
+      "projectUniqueName": "C:\\Users\\fatimakhm\\Desktop\\MentorAppPractice\\MentorAppLab\\MentorAppLab\\MentorAppLab.csproj",
       "projectName": "MentorAppLab",
-      "projectPath": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\MentorAppLab.csproj",
+      "projectPath": "C:\\Users\\fatimakhm\\Desktop\\MentorAppPractice\\MentorAppLab\\MentorAppLab\\MentorAppLab.csproj",
       "packagesPath": "C:\\Users\\fatimakhm\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\fatimakhm\\Desktop\\LabMVC\\MentorAppLab\\MentorAppLab\\obj\\",
+      "outputPath": "C:\\Users\\fatimakhm\\Desktop\\MentorAppPractice\\MentorAppLab\\MentorAppLab\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
